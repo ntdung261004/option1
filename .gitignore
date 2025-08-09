@@ -1,0 +1,25 @@
+# Bỏ qua thư mục ảo
+venv/
+env/
+
+# Bỏ qua file môi trường
+.env
+
+# Bỏ cache python
+__pycache__/
+
+# Bỏ file dữ liệu lớn
+*.csv
+*.zip
+*.tar.gz
+*.h5
+*.pkl
+*.pt 
+*.png
+*.jpg
+
+# Bỏ log
+*.log
+
+# VSCode settings
+.vscode/

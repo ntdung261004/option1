@@ -1,0 +1,289 @@
+{
+  "20250805_061932.jpg": {
+    "captured_at": "2025-08-05T06:19:32.430766",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9181943535804749,
+    "hit": true
+  },
+  "20250805_062022.jpg": {
+    "captured_at": "2025-08-05T06:20:22.863206",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9409202337265015,
+    "hit": true
+  },
+  "20250805_062026.jpg": {
+    "captured_at": "2025-08-05T06:20:26.820660",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9235814809799194,
+    "hit": true
+  },
+  "20250805_062028.jpg": {
+    "captured_at": "2025-08-05T06:20:29.144656",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9411381483078003,
+    "hit": true
+  },
+  "20250805_062031.jpg": {
+    "captured_at": "2025-08-05T06:20:31.336261",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9263799786567688,
+    "hit": true
+  },
+  "20250805_062035.jpg": {
+    "captured_at": "2025-08-05T06:20:35.625707",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9252740740776062,
+    "hit": true
+  },
+  "20250805_062155.jpg": {
+    "captured_at": "2025-08-05T06:21:55.561143",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.838239848613739,
+    "hit": true
+  },
+  "20250805_062157.jpg": {
+    "captured_at": "2025-08-05T06:21:57.538483",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.7690438032150269,
+    "hit": true
+  },
+  "20250805_062228.jpg": {
+    "captured_at": "2025-08-05T06:22:28.595953",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9037899971008301,
+    "hit": true
+  },
+  "20250805_062236.jpg": {
+    "captured_at": "2025-08-05T06:22:36.314408",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.8668743371963501,
+    "hit": true
+  },
+  "20250805_062237.jpg": {
+    "captured_at": "2025-08-05T06:22:38.176369",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.7788313031196594,
+    "hit": true
+  },
+  "20250805_062239.jpg": {
+    "captured_at": "2025-08-05T06:22:39.559377",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.82462078332901,
+    "hit": true
+  },
+  "20250805_062244.jpg": {
+    "captured_at": "2025-08-05T06:22:45.137730",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.8556646108627319,
+    "hit": true
+  },
+  "20250805_063053.jpg": {
+    "captured_at": "2025-08-05T06:30:53.778997",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9920017719268799,
+    "hit": true
+  },
+  "20250805_063123.jpg": {
+    "captured_at": "2025-08-05T06:31:23.908955",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.39004623889923096,
+    "hit": true
+  },
+  "20250805_063127.jpg": {
+    "captured_at": "2025-08-05T06:31:27.553614",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.39718055725097656,
+    "hit": true
+  },
+  "20250805_063129.jpg": {
+    "captured_at": "2025-08-05T06:31:29.320902",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.459099680185318,
+    "hit": true
+  },
+  "20250805_063134.jpg": {
+    "captured_at": "2025-08-05T06:31:34.974141",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.35167309641838074,
+    "hit": true
+  },
+  "20250805_063142.jpg": {
+    "captured_at": "2025-08-05T06:31:43.084157",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.6344689726829529,
+    "hit": true
+  },
+  "20250805_063144.jpg": {
+    "captured_at": "2025-08-05T06:31:44.639676",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.28305378556251526,
+    "hit": true
+  },
+  "20250805_063150.jpg": {
+    "captured_at": "2025-08-05T06:31:50.559621",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.2684341371059418,
+    "hit": true
+  },
+  "20250805_063152.jpg": {
+    "captured_at": "2025-08-05T06:31:53.090085",
+    "processed": true,
+    "label": null,
+    "confidence": 0.0,
+    "hit": false
+  },
+  "20250805_063155.jpg": {
+    "captured_at": "2025-08-05T06:31:55.932223",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.487423837184906,
+    "hit": true
+  },
+  "20250805_063202.jpg": {
+    "captured_at": "2025-08-05T06:32:02.777846",
+    "processed": true,
+    "label": null,
+    "confidence": 0.0,
+    "hit": false
+  },
+  "20250805_063734.jpg": {
+    "captured_at": "2025-08-05T06:37:34.414842",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9109755158424377,
+    "hit": true
+  },
+  "20250805_064255.jpg": {
+    "captured_at": "2025-08-05T06:42:55.859229",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.8513626456260681,
+    "hit": true
+  },
+  "20250805_064303.jpg": {
+    "captured_at": "2025-08-05T06:43:04.083709",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9102192521095276,
+    "hit": true
+  },
+  "20250805_064531.jpg": {
+    "captured_at": "2025-08-05T06:45:31.450923",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.786522626876831,
+    "hit": true
+  },
+  "20250805_064534.jpg": {
+    "captured_at": "2025-08-05T06:45:34.740596",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.7524536848068237,
+    "hit": true
+  },
+  "20250805_064542.jpg": {
+    "captured_at": "2025-08-05T06:45:42.776833",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.6459732055664062,
+    "hit": true
+  },
+  "20250805_064547.jpg": {
+    "captured_at": "2025-08-05T06:45:48.127418",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9028253555297852,
+    "hit": true
+  },
+  "20250805_064553.jpg": {
+    "captured_at": "2025-08-05T06:45:53.270384",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.9312984347343445,
+    "hit": true
+  },
+  "20250805_064557.jpg": {
+    "captured_at": "2025-08-05T06:45:58.054017",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.7518889307975769,
+    "hit": true
+  },
+  "20250805_064601.jpg": {
+    "captured_at": "2025-08-05T06:46:01.662652",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.7610458135604858,
+    "hit": true
+  },
+  "20250805_064609.jpg": {
+    "captured_at": "2025-08-05T06:46:09.996086",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.7991011738777161,
+    "hit": true
+  },
+  "20250805_064611.jpg": {
+    "captured_at": "2025-08-05T06:46:12.180128",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.5779389142990112,
+    "hit": true
+  },
+  "20250805_064614.jpg": {
+    "captured_at": "2025-08-05T06:46:14.529827",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.7878656387329102,
+    "hit": true
+  },
+  "20250805_064615.jpg": {
+    "captured_at": "2025-08-05T06:46:15.639502",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.8387664556503296,
+    "hit": true
+  },
+  "20250805_064618.jpg": {
+    "captured_at": "2025-08-05T06:46:19.167667",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.7961670756340027,
+    "hit": true
+  },
+  "20250805_064647.jpg": {
+    "captured_at": "2025-08-05T06:46:47.693647",
+    "processed": true,
+    "label": "bia_so_4",
+    "confidence": 0.6495358943939209,
+    "hit": true
+  },
+  "20250805_103506.jpg": {
+    "captured_at": "2025-08-05T10:35:06.639949",
+    "processed": true,
+    "label": null,
+    "confidence": 0.0,
+    "hit": false
+  }
+}
